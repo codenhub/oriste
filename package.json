@@ -1,9 +1,10 @@
 {
-  "name": "{{slug}}",
+  "name": "oriste",
   "version": "0.0.0",
   "private": true,
-  "description": "{{description}}",
-  "author": "{{holder}}",
+  "description": "A free, self-hosted helpdesk: every ticket, request, and conversation in one place.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": "Coden Agency",
   "type": "module",
   "scripts": {
     "build": "pnpm -r --if-present run build",
