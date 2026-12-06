@@ -1,6 +1,6 @@
 ---
 status: IMPLEMENTED
-last_updated: 2026-11-12
+last_updated: 2026-12-06
 scope: Index of the project documentation.
 ---
 
@@ -20,7 +20,7 @@ Every document in `docs/` is listed here. Adding, moving, or deleting one update
 
 | Document                                     | Contains                                                                                                         |
 | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| [Brand](guidelines/brand.md)                 | The name, the voice, and the visual identity, and why each was chosen.                                           |
+| [Brand](guidelines/brand.md)                 | The positioning, the name, the voice, the tagline, and the visual identity, and why each was chosen.             |
 | [Code](guidelines/code.md)                   | Naming, design, errors, inputs and state, testing practices, and documentation in code.                          |
 | [Documentation](guidelines/documentation.md) | Metadata, prompts, status and authority, recording decisions, exceptions, document roles, layout, and the voice. |
 | [Stack](guidelines/stack.md)                 | The conventions of the project's languages and the tools that check them.                                        |
@@ -32,9 +32,8 @@ Every document in `docs/` is listed here. Adding, moving, or deleting one update
 | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | [Workspace](workspace.md) | The root scripts and what each guarantees, the shared tool configurations, the pinned toolchain, installs, and dependency versions. |
 | [Tooling](tooling.md)     | Setup, how the scripts are implemented, the compiler and test runner configuration, narrowing a run, and adding a package.          |
+| [Assets](assets.md)       | The logo, app icon, favicon, and brand font files, how to place each, and how to rebuild them.                                      |
 | [CI](ci.md)               | The verification jobs, the setup action, action pinning, dependency updates, and branch protection.                                 |
-
-<!-- The project's own references for one repository area or process (for example assets or releases), as a table with the same columns. -->
 
 ## Specifications
 
