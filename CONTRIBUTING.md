@@ -4,6 +4,10 @@ This document defines the contributor workflow, from a working tree through vali
 
 [Documentation](docs/README.md) maps the guidelines, specifications, and references. [Tooling](docs/tooling.md) describes the commands below. [Agent instructions](AGENTS.md) contain agent-specific behavior and context guidance.
 
+## Outside contributions
+
+Oriste does not accept code from outside Coden Agency yet: without a contributor license agreement, code someone else writes could not ship in Oriste Cloud. [Licensing](docs/licensing.md#contributions) records why and what would change it. Issues are welcome: report a bug, ask for a feature, or describe a fix, and a maintainer will make it. A pull request from outside is closed with a link here.
+
 ## Setup
 
 Setup installs the project's pinned toolchain and dependencies:
