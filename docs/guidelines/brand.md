@@ -8,11 +8,15 @@ scope: How Oriste is positioned, named, sounds, and looks, and why each choice w
 
 This guideline records Oriste's brand: what it stands for, how it is written and spoken, and how it looks. [Assets](../assets.md) catalogs the files that carry it and how to place each one. Oriste is a Coden product: it follows the Coden family's conventions, such as lowercase logos, the asset naming, and Inter for interface text, and departs from them only where this guideline says why.
 
-It is a draft until its owner has read it: the name, the wordmark, and the blue were chosen on 2026-12-06, and the strategy, voice, and tagline below are proposed from the product's stated promise and still to be confirmed.
+It is a draft until its owner approves it as a whole. On 2026-12-06 the owner chose the name, the wordmark, the palette, the blue icon plate, the tagline, and white-labeling for a team's customers; the strategy and voice are proposed from the product's stated promise and still to be confirmed.
 
 ## Where the brand appears
 
-Oriste's brand appears on the project's own surfaces: the README, GitHub, the documentation, a future website, Oriste Cloud, and the screens of the people who answer requests in it. The people who send requests, a team's customers, see that team's helpdesk: its emails, its help portal, its chat widget. Whose name those carry is not decided; see [Not decided](#not-decided).
+Oriste's brand appears on the project's own surfaces: the README, GitHub, the documentation, a future website, Oriste Cloud, and the screens of the people who answer requests in it. The people who send requests, a team's customers, see that team's helpdesk: its emails, its help portal, its chat widget. Those carry only the team's own brand: its name, logo, and colors replace Oriste's, and no "Powered by Oriste" credit remains. Branding is a feature like any other, so it is free, and there is no vendor between a team and its customers for the brand to put back.
+
+Two things follow. Aegean blue is also the default accent of a helpdesk nobody has customized, so it has to work as a button color, which it does at 6.5:1 with white text. And copy that customers read speaks as the team: "We received your request", never "Oriste received your request".
+
+Rejected: a "Powered by Oriste" credit on the free version, as Crisp and Intercom carry on theirs. It would advertise Oriste on every customer email, but it makes branding a paid feature in all but name, which [Licensing](../licensing.md) rules out.
 
 ## Strategy
 
@@ -102,11 +106,13 @@ Tone shifts by situation while the voice stays the same: shortest in errors and 
 
 ## Tagline
 
-Not adopted. Candidates, with the Brazilian Portuguese checked alongside:
+**Every request, answered.** In Brazilian Portuguese: **Todo pedido, respondido.**
+
+It states the brand idea as what the customer gets, in three words that survive translation. "Yes? How can I help?" stays the story of the name, for the README and the website. Candidates considered, with the Brazilian Portuguese checked alongside:
 
 | Kind        | English                              | Brazilian Portuguese                     | Note                                                                                   |
 | ----------- | ------------------------------------ | ---------------------------------------- | -------------------------------------------------------------------------------------- |
-| Benefit     | Every request, answered.             | Todo pedido, respondido.                 | States the brand idea as the customer's outcome. Recommended.                          |
+| Benefit     | Every request, answered.             | Todo pedido, respondido.                 | Chosen.                                                                                |
 | Descriptive | Yes? How can I help?                 | Pois não? Em que posso ajudar?           | The name's own meaning; any helpdesk could say it, so it is the story behind the line. |
 | Descriptive | One conversation per request.        | Uma conversa por pedido.                 | Clear and owned; reads as a feature rather than a promise.                             |
 | Descriptive | The helpdesk you run yourself.       | O helpdesk que você mesmo hospeda.       | True of Zammad and FreeScout too.                                                      |
@@ -123,7 +129,7 @@ Not adopted. Candidates, with the Brazilian Portuguese checked alongside:
 | Imperative  | Answer like you're there.            | Responda como se estivesse lá.           | Coaches the agent instead of promising the customer.                                   |
 | Provocative | Support shouldn't cost per seat.     | Suporte não deveria custar por agente.   | A price argument; free is not what sets Oriste apart.                                  |
 
-Recommendation: **Every request, answered.**, with "Yes? How can I help?" kept for the README and the website's explanation of the name. No candidate was searched for prior use as another product's tagline, and a native speaker should check the Portuguese.
+No candidate was searched for prior use as another product's tagline, and a native speaker should check the Portuguese.
 
 ## Messaging
 
@@ -160,7 +166,7 @@ Rejected marks: two halves of a speech bubble (generic in the category); the ";"
 
 The icon is the first and last characters of the wordmark, "o;", in white on an Aegean-blue plate with corners rounded to 23% of the side, so it reads as a word and not as a code symbol. At 24 px and below, the small icon sets "o;" in Figtree ExtraBold (weight 800) at 72% of the plate's width, because the SemiBold strokes fall under 2 px at 16 px and blur in a browser tab.
 
-The plate departs from the family's ink plate: a browser tab is where agents find their helpdesk among a dozen others all day, and the blue plate is the one place the brand color can carry the recognition. This is a proposal; see [Not decided](#not-decided).
+The plate departs from the family's ink plate: a browser tab is where agents find their helpdesk among a dozen others all day, and the blue plate is the one place the brand color can carry the recognition. Rejected: the family's ink plate, which would make Oriste one more dark square in a row of tabs.
 
 ### Color
 
@@ -175,6 +181,8 @@ Approved pairings, with WCAG contrast ratios: Ink on Paper 15.7:1; Aegean blue o
 
 Proportion: mostly Paper or Ink, text in the other, and Aegean blue only where something can be acted on or where the brand signs, such as the ";" and the icon. A page with more blue than one button and the logo has too much.
 
+The palette is Oriste's own and departs from the `@codenhub/styles` greys the other Coden products use: Ink and Paper carry a little of the blue, so the neutrals and the accent read as one color family. Rejected: the family greys, which would leave the blue alone on a neutral ground like most of the category's blue products.
+
 Why: blue reads as calm and trustworthy, which suits support. It is also the category's color, so the deeper Aegean blue, close to the Greek flag's, ties it to the name rather than to the bright SaaS blues of Chatwoot, Crisp, and Help Scout. Rejected: `#2D6BDB`, a brighter blue too close to those products.
 
 ### Typography
@@ -188,8 +196,4 @@ Inter is the Coden family's interface typeface, drawn to stay clear at the small
 
 ## Not decided
 
-1. **Whose brand a team's customers see.** Whether the help portal, chat widget, and emails a team's customers receive carry Oriste's name, a "Powered by Oriste" credit, or only the team's own brand.
-2. **The neutrals.** Ink and Paper are blue-tinted; the other Coden products use the `@codenhub/styles` greys.
-3. **The icon plate.** Aegean blue, as above, or the family's ink plate.
-4. **The tagline.**
-5. **Interface details** that wait for the application: status colors for requests, the icon set, illustration, motion, and social images.
+Interface details that wait for the application: status colors for requests, the icon set, illustration, motion, and social images.
