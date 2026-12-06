@@ -24,7 +24,17 @@ Libraries published to npm under `@oriste/*` that run inside other people's prod
 
 ## Contributions
 
-Code a contributor writes stays theirs; without an agreement, Coden Agency receives it under the Sustainable Use License like anyone else, which does not allow selling it in Oriste Cloud. Before the project accepts outside contributions, it needs a contributor license agreement or an equivalent grant, as n8n has. That decision is open.
+Code a contributor writes stays theirs; without an agreement, Coden Agency receives it under the Sustainable Use License like anyone else, which does not allow selling it in Oriste Cloud.
+
+Until the project adopts a contributor license agreement, it accepts no code from outside Coden Agency. Issues, bug reports, and feature requests are welcome; a pull request from anyone else is closed with a pointer to [Contributing](../CONTRIBUTING.md#outside-contributions), and a fix it proposes can be reported as an issue instead. Decided on 2026-12-06, as the cheapest choice while there is no application code to contribute to; revisit it when outside contributors appear or before Oriste Cloud launches.
+
+Rejected for now:
+
+| Option                                                                                                                                             | Why it waits or lost                                                                                                                         |
+| -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| n8n's two-sentence agreement ("I give n8n permission to license my contributions on any terms they like"), checked by the hosted CLA Assistant app | The likely choice once contributions are wanted; until then it is an app to install and signatures held by a third party for nobody to sign. |
+| The same agreement, checked by a workflow that stores signatures in this repository                                                                | Keeps the records here, at the cost of one more privileged workflow to maintain.                                                             |
+| A Developer Certificate of Origin, the `Signed-off-by` line                                                                                        | Certifies where the code came from but grants no right beyond the license, so contributed code still could not be sold in Oriste Cloud.      |
 
 ## Rejected alternatives
 
