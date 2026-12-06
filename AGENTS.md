@@ -54,8 +54,7 @@ After:
 
 ## Project specifics
 
-- **Not "open source".** Oriste is under the Sustainable Use License, so call it source-available or fair-code, as [Licensing](docs/licensing.md) explains. A client library published to npm carries its own MIT `LICENSE` file.
-- **No paid-only features.** Every feature ships in the self-hosted version; Oriste Cloud sells hosting, not features.
+- **Licensing:** [Licensing](docs/licensing.md) owns how Oriste is described, which license a new package carries, and the rule that no feature is paid-only. Check a change against it rather than against a summary here.
 
 ## Knowledge
 
