@@ -1,5 +1,5 @@
 ---
-status: DRAFT
+status: APPROVED
 last_updated: 2026-12-06
 scope: How Oriste is positioned, named, sounds, and looks, and why each choice was made.
 ---
@@ -7,8 +7,6 @@ scope: How Oriste is positioned, named, sounds, and looks, and why each choice w
 # Brand
 
 This guideline records Oriste's brand: what it stands for, how it is written and spoken, and how it looks. [Assets](../assets.md) catalogs the files that carry it and how to place each one. Oriste is a Coden product: it follows the Coden family's conventions, such as lowercase logos, the asset naming, and Inter for interface text, and departs from them only where this guideline says why.
-
-It is a draft until its owner approves it as a whole. On 2026-12-06 the owner chose the name, the wordmark, the palette, the blue icon plate, the tagline, and white-labeling for a team's customers; the strategy and voice are proposed from the product's stated promise and still to be confirmed.
 
 ## Where the brand appears
 
