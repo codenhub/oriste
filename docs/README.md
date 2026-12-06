@@ -10,16 +10,11 @@ scope: Index of the project documentation.
 
 Every document in `docs/` is listed here. Adding, moving, or deleting one updates this index in the same change.
 
-<!--
-The project's overview documents, for example:
-
 ## Overview
 
-| Document                        | Contains                                    |
-| ------------------------------- | ------------------------------------------- |
-| [Architecture](architecture.md) | What goes where and why.                    |
-| [Roadmap](roadmap.md)           | Current focus, what is planned, what is not. |
--->
+| Document                  | Contains                                                    |
+| ------------------------- | ----------------------------------------------------------- |
+| [Licensing](licensing.md) | Which license each part of the repository carries, and why. |
 
 ## Guidelines
 
@@ -30,8 +25,6 @@ The project's overview documents, for example:
 | [Documentation](guidelines/documentation.md) | Metadata, prompts, status and authority, recording decisions, exceptions, document roles, layout, and the voice. |
 | [Stack](guidelines/stack.md)                 | The conventions of the project's languages and the tools that check them.                                        |
 | [Security](guidelines/security.md)           | Secrets, untrusted input, what stays out of logs, and reviewing a change.                                        |
-
-<!-- The project's own guidelines, as rows of the table above. Delete the Brand row when the project has no brand guidelines or keeps them elsewhere. -->
 
 ## Repository references
 

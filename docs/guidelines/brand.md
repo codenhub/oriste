@@ -1,98 +1,62 @@
 ---
 status: DRAFT
-last_updated: 2026-11-02
-scope: How {{name}} is named, sounds, and looks, and why each choice was made.
+last_updated: 2026-12-06
+scope: How Oriste is named, sounds, and looks, and why each choice was made.
 ---
 
 # Brand
 
-This guideline records {{name}}'s brand decisions and how to apply them: the name, the voice, and the visual identity. The files that carry the brand, such as logos, icons, and fonts, are cataloged where the project keeps its assets.
-
-<!--
-How to use this file. Delete this comment once the brand is filled in.
-
-- Fill in the sections that apply and delete the ones that do not. A small project may only need Name and Voice.
-- Record why each choice was made and, where real alternatives existed, which were rejected and why, as docs/guidelines/documentation.md requires. A brand decision without its reason gets reopened every time someone new joins.
-- If the brand lives elsewhere, for example a company brand published on its website or in a shared brand kit, do not copy it here. Replace the sections below with a link to that source, and keep only what is specific to this project: how the project's own name is written, which logo version it uses, and any refinement of the voice. A copy drifts from its source; a link does not.
-- Move the status to APPROVED once the decisions are agreed, and to IMPLEMENTED once the project's artwork, interface, and copy follow them.
--->
+This guideline records Oriste's brand decisions and how to apply them: the name and the visual identity. The logo files are in `assets/logo/`.
 
 ## Name
 
-<!--
-- How the name is written in prose (capitalization, spacing), and where a system requires another form (domains, package scopes, handles, file names, bundle identifiers).
-- How it is pronounced, if that is not obvious.
-- What it means: the story the name tells, which may differ from how it was coined.
-- Why it was kept: what was checked (pronunciation across languages, collisions with other products, search noise, domains), on what date, and its known weaknesses, accepted with it. Nothing here is legal clearance; say so if no trademark search was done.
-- Rejected alternatives, as a table of name, meaning, and why it lost.
-- If the project names things under the brand (packages, features, plans), the rule for when something carries the brand name and when it gets a neutral one, and the vocabulary for neutral names.
--->
+- **Written** "Oriste" in prose, and `oriste` where a system needs lowercase: the repository, the root package, the npm scope `@oriste`, and domains.
+- **Said** "o-ree-STEH", with the stress on the last syllable, as in Greek. An English reader's "o-RIST" is acceptable.
+- **Meaning:** Greek "ορίστε" is what someone says when picking up the phone or answering a call at the door: "Yes? How can I help?". It is the first thing a helpdesk says.
+- **Checked on 2026-12-06:** oriste.app, useoriste.com, getoriste.com, oriste.help, oriste.support, the npm scope `@oriste`, and the bare npm name `oriste` were free. oriste.com and the GitHub account `oriste` were taken. No trademark search was done; this is not legal clearance.
 
-## Voice
+Rejected names:
 
-The [documentation guidelines](documentation.md#voice) set the default voice for everything a person reads in this repository, with guardrails on where playfulness belongs. This section refines it for {{name}}: where the two differ on tone, this section wins for this project, and the guardrails hold either way. Leave it empty to use the default unchanged.
-
-<!--
-- Positioning, if the brand speaks to a market: who it is for, what it is, and the reason to believe it. List the assumptions it rests on until they are confirmed.
-- Personality: a few scales (serious to playful, restrained to expressive, technical to plain), where the brand sits on each, why, and the misreading to avoid.
-- Voice principles: each as a short rule with the same real sentence written in the brand's voice and in a nearby wrong voice.
-- How tone shifts by situation while the voice stays the same: errors and incidents, onboarding, marketing, social.
-- Words and constructions to use or avoid, including copy patterns that become noise when overused.
-- Taglines and messaging, if any: candidates with notes, the one adopted, and what was checked before adopting it.
--->
+| Name                                          | Why it lost                                                                                                |
+| --------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Rang ("you rang?")                            | Read as a restaurant: a brass desk bell, and "rango" is Brazilian Portuguese slang for food. Poor domains. |
+| Noren                                         | Domains taken, and many software products already use it.                                                  |
+| Duetbird, Helpwick, Porterbell, and compounds | Fused names sat between a short name that clicks and a single word with a meaning, and did neither well.   |
 
 ## Visual identity
 
-<!--
-The idea: the one thing the identity comes back to, and why the mark, colors, and motion follow from it.
--->
+The identity comes back to the name's meaning: a helpful answer to someone at the door. The Greek question mark is ";", so the wordmark "oriste;" reads "Yes? How can I help?".
+
+Keep the Greek link to the name and the one blue. Avoid postcard clichés, such as the meander pattern or white-and-blue domes, and food or restaurant cues, such as desk bells.
 
 ### Logo
 
-<!--
-- The mark and the full logo, and which version to use where: color and one-color, dark and light artwork, the app icon and favicon. Say what "dark" and "light" mean in file names.
-- Construction: geometry, typeface and tracking of a wordmark, and the optical adjustments, precise enough to redraw it.
-- Clear space and minimum sizes, on screen and in print.
-- Misuse: what not to do, such as retyping the wordmark, recoloring, stretching, or placing it where it loses contrast.
-- Animation, if any: what moves, timing, easing, and what is shown when reduced motion is requested.
-- Rejected marks and why each lost.
--->
+| File                  | Use                                                               |
+| --------------------- | ----------------------------------------------------------------- |
+| `oriste-on-light.svg` | The wordmark on light backgrounds: ink letters, Aegean-blue ";".  |
+| `oriste-on-dark.svg`  | The wordmark on dark backgrounds: paper letters, light-blue ";".  |
+| `oriste-icon.svg`     | The app icon and favicon: "o;" in white on an Aegean-blue square. |
+
+- **Construction:** "oriste;" set in Figtree SemiBold (weight 600), tracking −10/1000 em, outlined to paths. The ";" is punctuation inside the word, like the "!" in Yahoo!, not a separate symbol after it.
+- **Icon:** the first and last characters of the wordmark, "o;", on a rounded square, so the icon reads as a word and not as a code symbol.
+- **Misuse:** do not retype the wordmark in a font, recolor the ";" to match the letters, or show the ";" alone without the name. Alone, a semicolon reads as a developer tool and as the Project Semicolon mental-health symbol.
+- **Status:** the files are sketches. Before a release they still need overlapping shapes merged, a heavier cut of the icon for 16 px, a favicon set, one-color versions, and clear-space and minimum-size rules.
+
+Rejected marks: two halves of a speech bubble (generic in the category); the ";" standing in an open doorway, kept as an illustration idea for empty states and onboarding (the ";" becomes a smudge at favicon sizes, and the mark carried two ideas instead of one).
 
 ### Color
 
-<!--
-- The palette as tokens, with the source format (for example OKLCH) and derived values (hex, RGB, print starting points), and the role of each.
-- Approved foreground and background pairings with their contrast ratios, and what each is approved for.
-- Proportion: how much of a layout each color may cover.
-- Which look is primary (dark or light), and how it relates to the interface's theme setting.
-- Why these values, and the palettes that were rejected.
--->
+| Token       | Hex       | Role                                               |
+| ----------- | --------- | -------------------------------------------------- |
+| Aegean blue | `#0D5EAF` | The accent: the ";", the icon background, actions. |
+| Ink         | `#0E1A2B` | Text and the dark background.                      |
+| Paper       | `#EEF3FA` | The light background and text on Ink.              |
+| Light blue  | `#6FA3E0` | The accent on dark backgrounds.                    |
+
+Approved pairings, with WCAG contrast ratios: Ink on Paper 15.7:1; Aegean blue on Paper 5.8:1 and on white 6.5:1; white on Aegean blue 6.5:1; Light blue on Ink 6.7:1. Each passes AA for body text.
+
+Why: blue reads as calm and trustworthy, which suits support. It is also the category's color, so the deeper Aegean blue, close to the Greek flag's, ties it to the name rather than to the bright SaaS blues of Chatwoot, Crisp, and Help Scout. Rejected: `#2D6BDB`, a brighter blue too close to those products.
 
 ### Typography
 
-<!--
-- Each typeface with its role, license, and fallback.
-- A type scale, if the brand sets one.
-- Why each typeface was chosen, and the alternatives rejected.
--->
-
-### Iconography and graphic elements
-
-<!--
-- The icon family, its license, and how icons are sized and colored next to text.
-- Graphic devices drawn from the identity, with rules for using them.
--->
-
-### Motion
-
-<!--
-- Durations, easing, and the one moment of play, if there is one.
-- How every animation honors reduced motion.
--->
-
-### Print and merchandise
-
-<!--
-- Export format, color conversion, and proofing notes for printers.
-- Which logo version to use for each process (one ink, embroidery, full color).
--->
+Figtree, under the SIL Open Font License, draws the wordmark. The interface typeface is not chosen yet.

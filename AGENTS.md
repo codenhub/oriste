@@ -1,8 +1,8 @@
 # Agent instructions
 
-<!-- What the project is, in two or three sentences, and what a mistake in it costs. Then the documents to read before changing anything, such as an architecture overview or a list of invariants. -->
+Oriste is a self-hosted helpdesk, free to run with every feature, with a paid hosted version, Oriste Cloud, planned. A ticket, a request, and a conversation are one thing in it. The repository holds no application code yet: the architecture and stack of the app are open decisions, so do not settle them as a side effect of other work. Read [Licensing](docs/licensing.md) before adding a package, a dependency, or anything that would gate a feature behind payment.
 
-This repository is docs-first. [`docs/README.md`](docs/README.md) indexes every document. [`CONTRIBUTING.md`](CONTRIBUTING.md) is the workflow every change follows, and [`docs/tooling.md`](docs/tooling.md) lists the commands. Before delivering a change, run the gate [`CONTRIBUTING.md`](CONTRIBUTING.md#validation) names, `{{verify}}` unless the project narrows it.
+This repository is docs-first. [`docs/README.md`](docs/README.md) indexes every document. [`CONTRIBUTING.md`](CONTRIBUTING.md) is the workflow every change follows, and [`docs/tooling.md`](docs/tooling.md) lists the commands. Before delivering a change, run the gate [`CONTRIBUTING.md`](CONTRIBUTING.md#validation) names, `pnpm verify` unless the project narrows it.
 
 ## Working agreement
 
@@ -54,7 +54,8 @@ After:
 
 ## Project specifics
 
-<!-- Rules that hold only in this project, one bullet each with a bold lead, such as a boundary code must not cross, an invariant that every change keeps, or a generated file and the command that regenerates it. Delete this comment when there are none. -->
+- **Not "open source".** Oriste is under the Sustainable Use License, so call it source-available or fair-code, as [Licensing](docs/licensing.md) explains. A client library published to npm carries its own MIT `LICENSE` file.
+- **No paid-only features.** Every feature ships in the self-hosted version; Oriste Cloud sells hosting, not features.
 
 ## Knowledge
 
