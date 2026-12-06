@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/oriste-on-dark.svg">
-    <img src="assets/logo/oriste-on-light.svg" alt="Oriste" height="64">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/logo-light.svg">
+    <img src="assets/logo/logo-dark.svg" alt="Oriste" height="64">
   </picture>
 </p>
 
@@ -17,7 +17,7 @@ Oriste is at its very beginning: this repository holds the tooling, CI, and docu
 
 ## Repository
 
-- `assets/`: the logo files, described in the [brand guidelines](docs/guidelines/brand.md#logo).
+- `assets/`: the logo, app icon, favicon, and brand font, cataloged in [Assets](docs/assets.md).
 - `docs/`: the guidelines, specifications, and references the code follows.
 
 ## Development
